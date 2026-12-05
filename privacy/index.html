@@ -39,8 +39,8 @@
     <p class="meta">Effective Date: December 5, 2026 &bull; Publisher: BineGo Teknoloji (Mustafa Sahinli)</p>
 
     <section>
-      <h2>1. Summary (Data Not Collected by Developer)</h2>
-      <p><strong>Disc Soccer Arena</strong> is designed as an offline-first sports game with three optional 1v1 multiplayer modes: Local Wi-Fi, Apple Game Center, and Online room-code play powered by Unity Gaming Services. BineGo Teknoloji does <strong>not</strong> require user registration and does <strong>not</strong> collect, sell, rent, or store your personal data on developer-owned servers, and does not use any data for advertising or tracking. Only the optional Online room-code mode sends limited technical data to Unity Technologies as described in Section 5.</p>
+      <h2>1. Summary</h2>
+      <p><strong>Disc Soccer Arena</strong> is designed as an offline-first sports game with three optional 1v1 multiplayer modes: Local Wi-Fi, Apple Game Center, and Online room-code play powered by Unity Gaming Services. BineGo Teknoloji does <strong>not</strong> require user registration and does <strong>not</strong> sell or store your personal data on developer-owned servers. The app uses <strong>Google AdMob</strong> (with Google User Messaging Platform and Apple App Tracking Transparency) to display ads as described in Section 6, and optional Online room-code play sends limited technical data to Unity Technologies as described in Section 5.</p>
     </section>
 
     <section>
@@ -68,8 +68,13 @@
     </section>
 
     <section>
-      <h2>6. Third-Party Advertising &amp; Tracking</h2>
-      <p>This release build of <strong>Disc Soccer Arena</strong> does not embed third-party ad networks, behavioral tracking SDKs, or cross-app tracking identifiers (<code>NSPrivacyTracking = false</code>).</p>
+      <h2>6. Third-Party Advertising, Consent &amp; Tracking (Google AdMob, UMP &amp; ATT)</h2>
+      <p><strong>Disc Soccer Arena</strong> integrates the <strong>Google Mobile Ads (AdMob)</strong> SDK to serve banner, between-match interstitial, and optional rewarded video ads:</p>
+      <ul>
+        <li><strong>Consent Management (Google UMP):</strong> Before requesting ads in applicable regions (EEA, UK, Switzerland, and supported US states), the app presents Google's User Messaging Platform (UMP) consent form so you can choose between personalized or non-personalized advertising and manage vendor preferences. You can review or change your consent choice at any time in <strong>Settings &rarr; Ad Privacy</strong>.</li>
+        <li><strong>App Tracking Transparency (iOS ATT):</strong> On iOS, the app presents Apple's system App Tracking Transparency (<code>ATTrackingManager</code>) prompt before accessing the Identifier for Advertisers (IDFA). If you decline tracking, IDFA is not accessed or shared for cross-app tracking, and only non-personalized / limited ads are requested.</li>
+        <li><strong>Data Processed by Google AdMob &amp; Equal Protection:</strong> Depending on your consent and ATT choices, Google AdMob may process your device's IP address, coarse location derived from IP, advertising identifiers (IDFA on iOS if authorized, or AAID on Android), app/device diagnostics, and ad interaction events (impressions, clicks, and reward completions) for ad delivery, frequency capping, measurement, and fraud prevention. Google LLC processes this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">Google Partner Sites Policy</a>, and is contractually required to provide the same or equal protection of user data as described in this Privacy Policy.</li>
+      </ul>
     </section>
 
     <section>
@@ -79,7 +84,7 @@
 
     <section>
       <h2>8. Your Privacy Rights (GDPR, Swiss revDSG, UK GDPR, CCPA/CPRA)</h2>
-      <p>Because we do not collect or store personal data on our servers, you may reset statistics or disable local notifications inside the app, or uninstall the app at any time to permanently remove all local data. To request access to, or deletion of, the anonymous Unity Player ID created by Online room-code play, contact us at <a href="mailto:binego.com@gmail.com">binego.com@gmail.com</a> or Unity Technologies via the Unity Privacy Policy. For any privacy inquiry, contact <a href="mailto:binego.com@gmail.com">binego.com@gmail.com</a>.</p>
+      <p>You can withdraw or update your advertising consent at any time via <strong>Settings &rarr; Ad Privacy</strong> inside the app, disable tracking in iOS Settings (<em>Privacy &amp; Security &rarr; Tracking</em>) or reset/delete your Advertising ID in Android Settings, reset local match statistics, disable local notifications, or uninstall the app to permanently remove all local data. To request access to, or deletion of, the anonymous Unity Player ID created by Online room-code play, contact us at <a href="mailto:binego.com@gmail.com">binego.com@gmail.com</a> or Unity Technologies via the Unity Privacy Policy. For any privacy inquiry, contact <a href="mailto:binego.com@gmail.com">binego.com@gmail.com</a>.</p>
     </section>
 
     <p><a href="../">&larr; Back to Disc Soccer Arena Home</a></p>
